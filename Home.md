@@ -1,19 +1,15 @@
 # Virtual tour Wiki
 
 ## Features
-### skybox in CSS
+### Skybox in CSS
 Zit erin!
 
-### (inventory)
-toekomst
+### (Inventory)
+Komt nog
 
-### (buttons)
-toekomst
+### (Buttons)
+Komt nog
 
-## Praktijk
+## Ideeën
 
-### Code Examples
-Hier komen voorbeelden van stukken code
-
-### Gallery
-Hier komen de mooiste projecten
+### 
