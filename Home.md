@@ -16,4 +16,4 @@ toekomst
 Hier komen voorbeelden van stukken code
 
 ### Gallery
-Hier komen jullie projecten
+Hier komen de mooiste projecten
