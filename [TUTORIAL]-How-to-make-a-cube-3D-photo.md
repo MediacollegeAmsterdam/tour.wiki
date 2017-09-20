@@ -1,4 +1,4 @@
-## Cube 3D tutorial 
+## Cube 3D tutorial 👍 
 
 ### Equirectangular 3D map foto maken
 Download **JustPano** op een smartphone
