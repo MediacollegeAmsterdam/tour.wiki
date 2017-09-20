@@ -1,5 +1,13 @@
-// MAKEN VAN equirectangular 3D map. 
-(App komt eraan)
+### Equirectangular 3D map foto maken
+Download **JustPano**
+
+_Android_
+https://play.google.com/store/apps/details?id=com.justpano.justpano360
+
+_Apple_
+https://itunes.apple.com/gb/app/justpano/id1142493209?mt=8
+
+
 
 // convert to cube3D
 https://www.outerspace-software.com/bixoramamanual#download
