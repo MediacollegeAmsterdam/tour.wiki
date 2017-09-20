@@ -1,2 +1,0 @@
-# Galery
-## Hier komen projecten:
