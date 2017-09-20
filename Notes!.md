@@ -1,6 +1,6 @@
 # Current notes.
 **Min-X/Max-X:**
-Done, You cannot look up further than 90 degrees, Straight into the air.
+Done, You cannot look up further than 90 degrees, Straight into the air. - 
 Status: REVIEW!
 
 **Animations between locations/pictures:**
