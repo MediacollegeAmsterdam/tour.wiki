@@ -10,10 +10,10 @@ toekomst
 ### (buttons)
 toekomst
 
-## praktijk
+## Praktijk
 
-### tutorials
-hier komen tutorials als jullie die willen maken.
+### Code Examples
+Hier komen voorbeelden van stukken code
 
 ### Gallery
 Hier komen jullie projecten
