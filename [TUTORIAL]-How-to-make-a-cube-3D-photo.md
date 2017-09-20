@@ -1,5 +1,5 @@
 ## Cube 3D tutorial 👍 
-_Dit is nog niet getest helemaal getest - 9/20/2017 17:02_
+_Dit is nog niet helemaal getest - 9/20/2017 17:02_
 
 ### Equirectangular 3D map foto maken
 Download **[JustPano](http://www.justpano.com/)** op een smartphone
