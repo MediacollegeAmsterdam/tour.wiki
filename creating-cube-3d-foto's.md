@@ -1,5 +1,5 @@
-// MAKEN VAN equirectangular 3D map. (Spherical 3D, stiched, geef het maar een naam.)
-https://play.google.com/store/apps/details?id=com.vtcreator.android360&hl=nl
+// MAKEN VAN equirectangular 3D map. 
+(App komt eraan)
 
 // convert to cube3D
 https://www.outerspace-software.com/bixoramamanual#download
