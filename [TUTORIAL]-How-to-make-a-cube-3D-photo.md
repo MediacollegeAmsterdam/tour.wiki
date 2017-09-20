@@ -9,7 +9,7 @@ https://play.google.com/store/apps/details?id=com.justpano.justpano360
 _Apple_
 https://itunes.apple.com/gb/app/justpano/id1142493209?mt=8
 
-### De Equirectangular 3D map converten naar een cube 3D map
+### De equirectangular 3D map converten naar een cube 3D map
 https://www.outerspace-software.com/bixoramamanual#download
 
 ### Hier is een virus check voor het bovenstaande bestand 💯 
