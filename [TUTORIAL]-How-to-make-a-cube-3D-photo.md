@@ -15,3 +15,5 @@ https://www.outerspace-software.com/bixoramamanual#download
 ### Hier is een virus check voor het bovenstaande bestand 💯 
 https://www.howtogeek.com/howto/30508/make-sure-downloads-are-safe-before-downloading-them/
 https://www.virustotal.com/#/file/8875fabbfbf47784ac76193472493a18f2ddbc4f49ff63894422708a713583f5/detection
+
+_Voor meer vragen kun je langs bij Hjalmar, Ilias of Bas_
