@@ -2,10 +2,10 @@
 ## Hier komen projecten
 
 
----------------------
-HORROR STORY
-By Jesse Izeboud | Wesley Mennens | Bas Donjacour | Noah Falan
-[horror story]
+ProjectName | By
+--- | ---
+[horror story] | Jesse Izeboud, Wesley Mennens, Bas Donjacour Noah Falan
+
 ---------------------
 [//]: # (These are reference links used in the body)
 
