@@ -1,19 +1,26 @@
 # Virtual tour Wiki
-
-### Skybox in CSS
 This library constructs a skybox with css 3D and allows the user to rotate it in all directions, creating
 the illusion of virtual reality. The distortion is quit strong, but the illusion is there.
-
+---------------------
 ## Features
  - [Skybox in CSS]
  - [AutoPan]
  - [SphereMode] / PanoramaMode
+ - [Plug ins]
 
 ## Pages
- - [Tutorials]
- - [Future]
+ - [Tutorials] Create your own.
+ - [Future] All your Ideas for the future of this project
 
-## Pages
- - [Tutorials]
- - [Future]
+## Gallery & Code Examples
+ - [Gallery] Wow factor projects!
+ - [Code Examples] Easy projects for you to start with.
 
+
+
+
+[//]: # (These are reference links used in the body)
+
+   [Gallery]: <https://github.com/MediacollegeAmsterdam/tour/wiki/Gallery>
+   [Code Examples]: <https://github.com/MediacollegeAmsterdam/tour/wiki/Code-Examples>
+   [Gallery]: <https://github.com/MediacollegeAmsterdam/tour/wiki/Gallery>
