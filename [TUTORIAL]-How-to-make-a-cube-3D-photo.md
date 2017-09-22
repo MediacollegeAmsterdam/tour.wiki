@@ -1,9 +1,9 @@
 ## Cube 3D tutorial 👍 
 _Dit is nog niet helemaal getest - 9/20/2017 17:02_
 
-### Equirectangular 3D map foto maken
+### Equirectangular 3D map foto maken (apps)
 Download **[JustPano](http://www.justpano.com/)** op een smartphone
-Voor 
+_Foto's voor om je heen en boven en beneden _
 
 _Android_
 https://play.google.com/store/apps/details?id=com.justpano.justpano360
