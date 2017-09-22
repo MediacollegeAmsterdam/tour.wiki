@@ -5,10 +5,10 @@ _Dit is nog niet helemaal getest - 9/20/2017 17:02_
 Download **[JustPano](http://www.justpano.com/)** op een smartphone
 _Foto's voor om je heen en boven en beneden _
 
-_Android_
+ - _Android_
 https://play.google.com/store/apps/details?id=com.justpano.justpano360
 
-_Apple_
+ - _Apple_
 https://itunes.apple.com/gb/app/justpano/id1142493209?mt=8
 
 
