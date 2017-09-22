@@ -17,6 +17,8 @@ the illusion of virtual reality. The distortion is quit strong, but the illusion
  - [Gallery] Wow factor projects!
  - [Code Examples] Easy projects for you to start with.
 
+## Documentation
+ - [Documentation] 
 
 
 
@@ -30,3 +32,4 @@ the illusion of virtual reality. The distortion is quit strong, but the illusion
    [AutoPan]: <https://github.com/MediacollegeAmsterdam/tour/wiki/FEATURE-Autopan>   
    [Spheremode]: <https://github.com/MediacollegeAmsterdam/tour/wiki/FEATURE-Spheremode>
    [Plug-ins]: <https://github.com/MediacollegeAmsterdam/tour/wiki/FEATURE-Plugins>
+   [Documentation]: <https://github.com/MediacollegeAmsterdam/tour/wiki/DOCUMENTATION>
