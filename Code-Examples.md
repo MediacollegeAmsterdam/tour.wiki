@@ -1,5 +1,4 @@
-# Gallery
-## Hier komen projecten
+## Easy projects for you to start with
 
 Image | title/link | Description | Contributor(s)
 --- | --- | --- | ---
