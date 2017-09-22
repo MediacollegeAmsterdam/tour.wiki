@@ -25,3 +25,4 @@ the illusion of virtual reality. The distortion is quit strong, but the illusion
    [Gallery]: <https://github.com/MediacollegeAmsterdam/tour/wiki/Gallery>
    [Code Examples]: <https://github.com/MediacollegeAmsterdam/tour/wiki/Code-Examples>
    [Gallery]: <https://github.com/MediacollegeAmsterdam/tour/wiki/Gallery>
+   [Tutorials]: <https://github.com/MediacollegeAmsterdam/tour/wiki/Tutorials>
