@@ -1,9 +1,9 @@
 # Gallery
 ## Hier komen projecten
 
-Link | Image | Description | Team
---- | --- | ---
-[code_example] | ![icon100x100](http://snoh.hosts.ma-cloud.nl/projects/tour/protoytpe360_viewer/icon.png) | ShowCase New Features |  Hjalmar Snoep
+Image | title/link | Description | Contributor(s)
+--- | --- | --- | ---
+![icon100x100](http://snoh.hosts.ma-cloud.nl/projects/tour/protoytpe360_viewer/icon.png) |[code_example]  | ShowCase New Features |  Hjalmar Snoep
 
 
 ---------------------
