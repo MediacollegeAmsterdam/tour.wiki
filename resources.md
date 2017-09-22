@@ -1,4 +1,5 @@
-# IMAGES voor een test-tour (maak je eigen images, maar om te oefenen..)
+# IMAGES 
+voor een test-tour (maak je eigen images, maar dit zijn de images bij de code voorbeelden uit de html presentatie.
  - [minecraft]
  - [pokemon]
  - [schooL]
