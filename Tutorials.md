@@ -1,9 +1,9 @@
- - [cube 3D foto with app on your phone]
- - [cube 3D foto from panorama]
- - [connecting places] 
+ - [Creating a Cube 3D photo with app on your phone]
+ - [Creating a Cube 3D photo from panorama]
+ - [Connecting places with arrays] 
 
 [//]: # (These are reference links used in the body)
 
-   [cube 3D foto with app on your phone]: <https://github.com/MediacollegeAmsterdam/tour/wiki/%5BTUTORIAL%5D-How-to-make--to-make-a-cube-3D-photo-from-panorama-photo>
-   [cube 3D foto from panorama]: <https://github.com/MediacollegeAmsterdam/tour/wiki/%5BTUTORIAL%5D-How-to-make-a-cube-3D-photo>
-   [connecting places]: <https://github.com/MediacollegeAmsterdam/tour/wiki/%5BTUTORIAL%5D-How-to-make-a-tour,-using-places-and-connections-in-an-array>
+   [Creating a Cube 3D photo with app on your phone]: <https://github.com/MediacollegeAmsterdam/tour/wiki/%5BTUTORIAL%5D-How-to-make--to-make-a-cube-3D-photo-from-panorama-photo>
+   [Creating a Cube 3D photo from panorama]: <https://github.com/MediacollegeAmsterdam/tour/wiki/%5BTUTORIAL%5D-How-to-make-a-cube-3D-photo>
+   [Connecting places with arrays]: <https://github.com/MediacollegeAmsterdam/tour/wiki/%5BTUTORIAL%5D-How-to-make-a-tour,-using-places-and-connections-in-an-array>
