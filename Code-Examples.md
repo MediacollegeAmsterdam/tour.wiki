@@ -59,3 +59,30 @@ Edit by: Dalí Klaassen
 Code by: Jesse De jong
 
 Edit by: Dalí Klaassen
+
+## Follow mouse position
+```javascript
+function mouseUpHandler(e) 
+    {
+        e = e || window.event;
+        mouse.down = false;
+
+        // check if user moved the view!
+        var dx=mouse.x-mouse.start_x;
+        var dy=mouse.y-mouse.start_y;
+        var dist_swiped=Math.sqrt(dxdx+dydy);
+        //console.log("distance swiped: "+dist_swiped);
+        if(dist_swiped<20)
+        {
+            //console.log("click direction "+mouse.dir);
+             broadCastEvent({type:"click",data:mouse.dir});
+
+            if(callback!=null) callback(mouse.dir);
+        }
+        e.preventDefault();
+    }
+```
+Code by: Jesse De jong
+
+Edit by: Dalí Klaassen
+
