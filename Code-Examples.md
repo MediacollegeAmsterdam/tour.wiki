@@ -41,3 +41,17 @@ Edit by: Dalí Klaassen
 Code by: Jesse De jong
 
 Edit by: Dalí Klaassen
+
+## Change image
+
+   function loadLocation(x){
+            // laat een nieuwe plek zien.
+            panoSphere.showCustomNode({
+                front: "img/node"+x+"/front.jpg",
+                back: "img/node"+x+"/back.jpg",
+                left: "img/node"+x+"/left.jpg",
+                right: "img/node"+x+"/right.jpg",
+                up: "img/node"+x+"/up.jpg",
+                down: "img/node"+x+"/down.jpg",
+            });
+        }
