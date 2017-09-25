@@ -11,7 +11,7 @@ the illusion of virtual reality. The distortion is quit strong, but the illusion
 
 ## Pages
  - [Tutorials] Create your own.
- - [Future] All your Ideas for the future of this project
+ - [Ideas] All your Ideas for the future of this project
 
 ## Gallery & Code Examples
  - [Gallery] Wow factor projects!
@@ -33,3 +33,4 @@ the illusion of virtual reality. The distortion is quit strong, but the illusion
    [Spheremode]: <https://github.com/MediacollegeAmsterdam/tour/wiki/FEATURE-Spheremode>
    [Plug-ins]: <https://github.com/MediacollegeAmsterdam/tour/wiki/FEATURE-Plugins>
    [Documentation]: <https://github.com/MediacollegeAmsterdam/tour/wiki/DOCUMENTATION>
+   [Ideas]: <https://github.com/MediacollegeAmsterdam/tour/wiki/Ideas>
