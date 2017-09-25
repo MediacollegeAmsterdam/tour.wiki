@@ -15,4 +15,5 @@ https://www.browserstack.com
 * Firefox Nightly 58 (Can't move screen)
 
 Research by: Cem den Ouden
+
 Wiki by: Dalí Klaassen
