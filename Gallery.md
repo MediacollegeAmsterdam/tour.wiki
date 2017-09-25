@@ -17,7 +17,8 @@ Image | Link | Description | Team
 
 Image | Link | Description | Team
 --- | --- | --- | ---
-![icon100x100](http://lh3.googleusercontent.com/QqoGfgjhR5CbX8OlPFUL9g2ykbr4mi8cZrmi0nBLytJJwI07Ril_eJmswwbwbV0NNN_3=w300) | [Street Viewer] | Concept Street Viewer | Rick Hinfelaar
+![icon100x100](https://avatars2.githubusercontent.com/u/22473955?v=4&s=400)
+ | [Street Viewer] | Concept Street Viewer | Rick Hinfelaar
 
 
 ---------------------
