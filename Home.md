@@ -6,7 +6,7 @@ the illusion of virtual reality. The distortion is quit strong, but the illusion
 ## Features
  - [Skybox in CSS]
  - [AutoPan]
- - [SphereMode] / PanoramaMode
+ - [SphereMode] / [PanoramaMode]
  - [Plug-ins]
 
 ## Pages
@@ -36,3 +36,4 @@ the illusion of virtual reality. The distortion is quit strong, but the illusion
    [Documentation]: <https://github.com/MediacollegeAmsterdam/tour/wiki/DOCUMENTATION>
    [Ideas]: <https://github.com/MediacollegeAmsterdam/tour/wiki/Ideas>
    [Compatibility]: <https://github.com/MediacollegeAmsterdam/tour/wiki/Compitability>
+   [PanoramaMode]: <https://github.com/MediacollegeAmsterdam/tour/wiki/FEATURE-Spheremode>
