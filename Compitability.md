@@ -4,8 +4,7 @@ https://www.browserstack.com
 
 * Opera 47.0
 * Opera Developer 49.0.2720.0
-
-
+* Google Chrome 60.0.3
 
 ## Not compatible browsers
 
@@ -13,6 +12,7 @@ https://www.browserstack.com
 * Firefox 55.0.3 (Can't move screen)
 * Microsoft Edge 40 (Picture bugged)
 * Firefox Nightly 58 (Can't move screen)
+* Internet Explorer 11.608 (Movement bugged)
 
 Research by: Cem den Ouden
 
