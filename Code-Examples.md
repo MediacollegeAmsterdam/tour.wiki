@@ -26,4 +26,5 @@ Image | title/link | Description | Contributor(s)
             }
 
 Code by: Jesse De jong
+
 Edit by: Dalí Klaassen
