@@ -25,5 +25,5 @@ Image | title/link | Description | Contributor(s)
                 document.getElementById("sphereButton").innerHTML ='Zet SphereModus uit' ;
             }
 
-### Code by: Jesse De jong
-### Edit by: Dalí Klaassen
+Code by: Jesse De jong
+Edit by: Dalí Klaassen
