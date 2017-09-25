@@ -30,7 +30,7 @@ Code by: Jesse De jong
 
 Edit by: Dalí Klaassen
 
-## Pop-up with the direction user clicks an image
+## Pop-up with the direction when a user clicks an image
 ```javascript
    panoSphere.setCallback(clickSomething); // zodra de gebruiker klikt, wordt dit aangeroepen.
         function clickSomething(richting)
