@@ -18,6 +18,7 @@ https://www.browserstack.com
 
 NOT TESTED
 
+-----------------------------
 Research by: Cem den Ouden
 
 Wiki by: Dalí Klaassen
