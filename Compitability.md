@@ -8,13 +8,13 @@ https://www.browserstack.com
 * Safari 11
 
 ## Not compatible browsers
-
-* Tor Browser (Picture bugged)
-* Firefox 55.0.3 (Can't move screen)
-* Microsoft Edge 40 (Picture bugged)
-* Firefox Nightly 58 (Can't move screen)
-* Internet Explorer 11.608 (Movement bugged)
-
+```diff
+- * Tor Browser (Picture bugged)
+- * Firefox 55.0.3 (Can't move screen)
+- * Microsoft Edge 40 (Picture bugged)
+- * Firefox Nightly 58 (Can't move screen)
+- * Internet Explorer 11.608 (Movement bugged)
+```
 ### Mobile Compitability
 
 NOT TESTED
