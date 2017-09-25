@@ -12,6 +12,7 @@ Image | title/link | Description | Contributor(s)
 
 ## Enable SphereMode
 
+```javascript
       function panoramaEnable() {
             // Als op de button wordt geklikt:
             if(panoSphere.getSphereMode()==true)
@@ -24,7 +25,7 @@ Image | title/link | Description | Contributor(s)
                 panoSphere.setSphereMode(true);
                 document.getElementById("sphereButton").innerHTML ='Zet SphereModus uit' ;
             }
-
+```
 Code by: Jesse De jong
 
 Edit by: Dalí Klaassen
