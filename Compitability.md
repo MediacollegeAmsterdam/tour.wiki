@@ -2,7 +2,7 @@ https://www.browserstack.com
 
 ## Compatible browsers
 ```diff
-* + Opera 47.0
++ Opera 47.0
 + * Opera Developer 49.0.2720.0
 + * Google Chrome 60.0.3
 + * Safari 11
