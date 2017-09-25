@@ -13,7 +13,7 @@ Image | Link | Description | Team
    [horror story]: <https://23215.hosts.ma-cloud.nl/tour/>
    [code_example]: <http://snoh.hosts.ma-cloud.nl/projects/tour/protoytpe360_viewer/index.html>
 
-
+Icons in 100x100
 
 Image | Link | Description | Team
 --- | --- | --- | ---
