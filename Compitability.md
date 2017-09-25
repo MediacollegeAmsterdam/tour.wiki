@@ -14,6 +14,10 @@ https://www.browserstack.com
 * Firefox Nightly 58 (Can't move screen)
 * Internet Explorer 11.608 (Movement bugged)
 
+### Mobile Compitability
+
+NOT TESTED
+
 Research by: Cem den Ouden
 
 Wiki by: Dalí Klaassen
