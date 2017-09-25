@@ -11,7 +11,6 @@ Image | title/link | Description | Contributor(s)
    [code_example]: <http://snoh.hosts.ma-cloud.nl/projects/tour/protoytpe360_viewer/index.html>
 
 ## Enable SphereMode
-
 ```javascript
       function panoramaEnable() {
             // Als op de button wordt geklikt:
@@ -31,20 +30,20 @@ Code by: Jesse De jong
 Edit by: Dalí Klaassen
 
 ## Pop-up with the direction user clicks an image
-
+```javascript
    panoSphere.setCallback(clickSomething); // zodra de gebruiker klikt, wordt dit aangeroepen.
         function clickSomething(richting)
         {
             console.log("er is geklikt op: "+richting);
             panoSphere.popup.show("er is geklikt op: "+richting);
         }
-
+```
 Code by: Jesse De jong
 
 Edit by: Dalí Klaassen
 
 ## Change image
-
+```javascript
    function loadLocation(x){
             // laat een nieuwe plek zien.
             panoSphere.showCustomNode({
@@ -56,3 +55,7 @@ Edit by: Dalí Klaassen
                 down: "img/node"+x+"/down.jpg",
             });
         }
+```
+Code by: Jesse De jong
+
+Edit by: Dalí Klaassen
