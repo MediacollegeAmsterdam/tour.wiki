@@ -23,6 +23,5 @@ Image | Link | Description | Team
 ---------------------
 [//]: # (These are reference links used in the body, add links hieronder..)
 
-   [horror story]: <https://23215.hosts.ma-cloud.nl/tour/>
+   [Street Viewer]: <http://23984.hosts.ma-cloud.nl/Bewijzenmap/jaar2/intro/tour/index.html>
    [code_example]: <http://snoh.hosts.ma-cloud.nl/projects/tour/protoytpe360_viewer/index.html>
-
