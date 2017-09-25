@@ -12,6 +12,7 @@ the illusion of virtual reality. The distortion is quit strong, but the illusion
 ## Pages
  - [Tutorials] Create your own.
  - [Ideas] All your Ideas for the future of this project
+ - [Compatibility] Check if your browser is compabitle!
 
 ## Gallery & Code Examples
  - [Gallery] Wow factor projects!
@@ -34,3 +35,4 @@ the illusion of virtual reality. The distortion is quit strong, but the illusion
    [Plug-ins]: <https://github.com/MediacollegeAmsterdam/tour/wiki/FEATURE-Plugins>
    [Documentation]: <https://github.com/MediacollegeAmsterdam/tour/wiki/DOCUMENTATION>
    [Ideas]: <https://github.com/MediacollegeAmsterdam/tour/wiki/Ideas>
+   [Compatibility]: <https://github.com/MediacollegeAmsterdam/tour/wiki/Compitability>
