@@ -28,3 +28,16 @@ Image | title/link | Description | Contributor(s)
 Code by: Jesse De jong
 
 Edit by: Dalí Klaassen
+
+## Pop-up with the direction user clicks an image
+
+   panoSphere.setCallback(clickSomething); // zodra de gebruiker klikt, wordt dit aangeroepen.
+        function clickSomething(richting)
+        {
+            console.log("er is geklikt op: "+richting);
+            panoSphere.popup.show("er is geklikt op: "+richting);
+        }
+
+Code by: Jesse De jong
+
+Edit by: Dalí Klaassen
