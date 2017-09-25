@@ -39,6 +39,7 @@ Edit by: Dalí Klaassen
             panoSphere.popup.show("er is geklikt op: "+richting);
         }
 ```
+-----------------------
 Code by: Jesse De jong
 
 Edit by: Dalí Klaassen
