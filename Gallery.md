@@ -29,7 +29,7 @@ Image | Link | Description | Team
 
 Image | Link | Description | Team
 --- | --- | --- | ---
-![icon100x100](https://www.google.nl/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjDsomupcXWAhXRLVAKHWN8DJIQjRwIBw&url=https%3A%2F%2Flt.wikipedia.org%2Fwiki%2F1_euro_moneta&psig=AFQjCNFbgdFeMHnau5aEFNqf0_9fr3jvVg&ust=1506599142175813)|[School viewer] | School tour | Beau van Aanholt, Cas Foole, Arthur Gonzalez, Pepijn Scheer
+![icon100x100](https://upload.wikimedia.org/wikipedia/lt/thumb/7/7b/Euro_1_new.png/100px-Euro_1_new.png)|[School viewer] | School tour | Beau van Aanholt, Cas Foole, Arthur Gonzalez, Pepijn Scheer
 
 
 ---------------------
