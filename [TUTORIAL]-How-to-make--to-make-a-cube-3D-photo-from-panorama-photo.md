@@ -1,1 +1,0 @@
-Knip ze in vieren, zet ze in de skybox als front left right back en zet SphereMode op false..
