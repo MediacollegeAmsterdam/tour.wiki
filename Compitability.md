@@ -17,7 +17,7 @@ https://www.browserstack.com
 ```
 ### Mobile Compitability
 ```diff
-- NOT TESTED
+- NONE. (no screen interaction at all,)
 ```
 -----------------------------
 Research by: Cem den Ouden
