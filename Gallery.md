@@ -25,3 +25,15 @@ Image | Link | Description | Team
 
    [Street Viewer]: <http://23984.hosts.ma-cloud.nl/Bewijzenmap/jaar2/intro/tour/index.html>
    [code_example]: <http://snoh.hosts.ma-cloud.nl/projects/tour/protoytpe360_viewer/index.html>
+
+
+Image | Link | Description | Team
+--- | --- | --- | ---
+![icon100x100](https://www.google.nl/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&ved=0ahUKEwj7lOmdpMXWAhWPJlAKHWzoDDoQjRwIBw&url=http%3A%2F%2Fforum.worldoftanks.eu%2Findex.php%3F%2Ftopic%2F101585-seriously-wtf-is-this-shit-matchmaking%2F&psig=AFQjCNGBcTTtipXOc2As7IJNM29_9rn4tA&ust=1506598852631544)|[School viewer] | School tour | Beau van Aanholt, Cas Foole, Arthur Gonzalez, Pepijn Scheer
+
+
+---------------------
+[//]: # (These are reference links used in the body, add links hieronder..)
+
+   [School Viewer]: <http://22937.hosts.ma-cloud.nl/Bewijzenmap/p2.1/vtour/>
+   [code_example]: <http://snoh.hosts.ma-cloud.nl/projects/tour/protoytpe360_viewer/index.html>
